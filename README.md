@@ -34,11 +34,10 @@ repository.
 
 | Dataset | Observation | Prediction | DCT coefficients | Reverse steps | Samples |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| ETH-UCY | 8 | 12 | 10 | 5 | 20 |
 | SDD | 8 | 12 | 10 | 5 | 20 |
 | NBA | 10 | 20 | 20 | 5 | 20 |
 
-Training parameters are defined in `configs/(eth/hotel/univ/zara1/zara2).yml`, `configs/sdd.yml` and `configs/nba.yml`.
+Training parameters are defined in `configs/sdd.yml` and `configs/nba.yml`.
 
 ## Training and Evaluation
 
