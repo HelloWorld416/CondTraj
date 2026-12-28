@@ -109,7 +109,7 @@ class SDDDataset(Dataset):
         super().__init__()
         self.obs_len = obs_len
         self.pred_len = pred_len
-        filename = "train_8_12.npy" if mode == "train" else "val_8_12.npy"
+        filename = "sdd_train.npy" if mode == "train" else "sdd_test.npy"
         trajectories = np.load(os.path.join(data_path, "sdd", filename))[:, :, :2]
         if trajectories.shape[1] != obs_len + pred_len:
             raise ValueError(f"unexpected SDD trajectory shape: {trajectories.shape}")
