@@ -20,8 +20,8 @@ Place the preprocessed datasets under `data/`:
 ```text
 data/
 |-- sdd/
-|   |-- train_8_12.npy
-|   `-- val_8_12.npy
+|   |-- sdd_train.npy
+|   `-- sdd_test.npy
 `-- nba/
     |-- nba_train.npy
     `-- nba_test.npy
