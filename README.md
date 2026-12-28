@@ -27,8 +27,6 @@ data/
     `-- nba_test.npy
 ```
 
-Dataset files, checkpoints, logs, and visualizations are excluded from the
-repository.
 
 ## Configuration
 
