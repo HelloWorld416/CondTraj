@@ -71,6 +71,5 @@ This project is released under the [Apache License 2.0](LICENSE).
 
 The code implementation borrows from
 [HumanMAC](https://github.com/LinghaoChan/HumanMAC) and
-[LED](https://github.com/MediaBrain-SJTU/LED). The data preprocessing pipeline
-is the same as [CGD-TraP](https://github.com/HelloWorld416/CGD-TraP). We thank
+[LED](https://github.com/MediaBrain-SJTU/LED). We thank
 the authors for sharing their work and code.
