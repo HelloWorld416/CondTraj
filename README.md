@@ -19,8 +19,8 @@ We provide the preprocessed datasets used in our experiments.
 
 | Dataset | Download |
 |:--------|:--------:|
-| Stanford Drone Dataset (SDD) | [Google Drive]([SDD_LINK](https://drive.google.com/drive/folders/1azuW_AKYqBjJCBM9UllvNmkNwJszny4B?usp=sharing)) |
-| NBA SportVU (NBA) | [Google Drive]([NBA_LINK](https://drive.google.com/drive/folders/1-eu0y9caDBv_EdcepRL5tGEMNrfW77D9?usp=sharing)) |
+| Stanford Drone Dataset (SDD) | [Google Drive](https://drive.google.com/drive/folders/1azuW_AKYqBjJCBM9UllvNmkNwJszny4B?usp=sharing) |
+| NBA SportVU (NBA) | [Google Drive](https://drive.google.com/drive/folders/1-eu0y9caDBv_EdcepRL5tGEMNrfW77D9?usp=sharing) |
 
 
 Please download the corresponding dataset and place it under
